@@ -85,3 +85,4 @@ View the Outliers
 {r}
 print(outlier_analysis[, c("week", "dow", "date", "demand", "z_score")])
 
+git add --all
